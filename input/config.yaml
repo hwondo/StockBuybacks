@@ -1,0 +1,44 @@
+### Configuration file ###
+
+# --- Data Acquisition --- #
+
+# API Keys and Credentials #
+FRED_API_KEY: 'd122ddbf172cfa6f0b3535936877d9d1' # obtain from 'https://fred.stlouisfed.org/'
+SEC_USER: "Hwondo hosea.wondo@gmail.com" # obtain from 'https://www.sec.gov/'
+
+# Date range for data retrieval # 
+start_date: 2012-01-01
+end_date: 2022-12-31
+
+# Data to be downloaded #
+fred_series: # name (arbitary): fred series code (match code from fred)
+    GDP_Avg_Yr": GDP
+    Inflation_Avg_Yr: FPCPITOTLZGUSA
+    Rate_Avg_Yr: FEDFUNDS
+    Corp_Profit_after_Tax: CP
+    Yield_10_Avg_Yr: DGS10
+    Yield_5_Avg_Yr: DGS5
+    Sahm_Rule_Recession_Indicator: SAHMREALTIME
+
+sec_labels: # name (arbitary): sec label (match label from SEC)
+    Net_Profit_Loss: NetIncomeLoss
+    Current_Assets: AssetsCurrent
+    Current_Liabilities: LiabilitiesCurrent
+    Total_Equity: StockholdersEquity
+    Cash: CashAndCashEquivalentsAtCarryingValue
+    Inventory: InventoryNet
+    Dividends: PaymentsOfDividendsCommonStock
+    Buybacks: PaymentsForRepurchaseOfCommonStock
+
+
+# --- Directories --- #
+directories: # working directory from main.py in src/. 
+    raw: "../data/raw"
+    interim: "../data/interim"
+    processed: "../data/processed"
+
+    logs: "../output/logs"
+    grids: "../output/grid_search"
+    reports: "../output/reports"
+
+

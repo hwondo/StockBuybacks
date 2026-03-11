@@ -1,0 +1,7 @@
+^GSPC
+^IXIC
+^DJI
+^RUT
+^FTSE
+^HSI
+^N225

@@ -1,0 +1,3 @@
+Best Parameters: {'batch_size': 32, 'epochs': 100, 'model__hidden_layer': (64,), 'model__learning_rate': 0.001}
+Best CV MSE: -0.5740080889195578
+RMSE: 1.1373

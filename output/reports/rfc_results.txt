@@ -1,0 +1,11 @@
+Best Parameters: {'bootstrap': True, 'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 2, 'min_samples_split': 6, 'n_estimators': 120}
+Best CV F1 Score: 0.8888543445181043
+              precision    recall  f1-score   support
+
+           0       0.66      0.31      0.43       169
+           1       0.82      0.95      0.88       559
+
+    accuracy                           0.80       728
+   macro avg       0.74      0.63      0.65       728
+weighted avg       0.78      0.80      0.78       728
+
